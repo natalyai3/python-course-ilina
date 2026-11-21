@@ -77,8 +77,11 @@ def multiples_of_three(n):
 
 
 def reversed_snapshots(n):
-    # Используется срез списка со снэпшотами с шагом -1 - в обратном порядке
-    return snapshots(n)[::-1]
+    # Используется функция snapshots() для создания списка
+    result = snapshots(n)
+    # Используется метод reverse(), который изменяет список
+    result.reverse()
+    return result
 
 
 def squares(n):
@@ -183,10 +186,10 @@ def remove_first(cart):
 
 
 def sorted_cart(cart):
-    # Используется метод sorted() для сортировки
-    # При этом sorted() работает с копией, поэтому записываем в новую переменную
-    cart_sorted = sorted(cart)
-    return cart_sorted
+    # Используется метод sort() для сортировки
+    # При этом sort() работает с оригинальным списком, а не с копией
+    cart.sort()
+    return cart
 
 
 def copy_cart(cart):
