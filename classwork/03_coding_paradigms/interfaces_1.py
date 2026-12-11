@@ -443,6 +443,7 @@ def task_5_5() -> int:
 def task_5_6(raw_json: str) -> float:
     """Распарсить JSON-строку и вернуть price * qty."""
     d = json.loads(raw_json)
+    # Обращение по ключам к значениям
     return d["price"] * d["qty"]
 
 
